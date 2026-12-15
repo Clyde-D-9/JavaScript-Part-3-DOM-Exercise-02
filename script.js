@@ -17,3 +17,15 @@ const toggleStatusBtn = document.getElementById("toggleStatusBtn")
 toggleStatusBtn.addEventListener("click", function(){
     document.getElementById("profileCard").classList.toggle("active-status");
 })
+
+const changeImageBtn = document.getElementById("changeImageBtn");
+
+const profileImage = document.getElementById("profileImage");
+
+changeImageBtn.addEventListener("click", function(){
+
+    let newImage = prompt("Enter your new image URL:");
+
+    profileImage.src = newImage;
+
+});
